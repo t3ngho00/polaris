@@ -2,7 +2,13 @@
 
 Polaris is a browser-based IDE for editing multi-file projects, getting AI coding assistance, and previewing changes in the same workspace. It combines CodeMirror, a live project store, and a WebContainer runtime.
 
-**Demo** · [Run locally](#run-locally) · [Explore the editor source](https://github.com/t3ngho00/polaris/tree/main/src/features)
+[Try the offline editor demo](#editor-demo) · [Run the full app locally](#run-locally) · [Explore the editor source](https://github.com/t3ngho00/polaris/tree/main/src/features)
+
+## Editor demo
+
+![Polaris’s CodeMirror editor showing a sample HTML file alongside its live preview](polaris-editor-demo.jpg)
+
+Download [`polaris-editor-demo.html`](polaris-editor-demo.html) using GitHub’s **Download raw file** button and open it in a browser. Edit the heading in `index.html` or switch to `styles.css` to see the preview change. The offline demo runs the Polaris editor with two sample files and an HTML/CSS preview. The full workspace setup below adds cloud storage, sign-in, AI assistance, and the WebContainer terminal.
 
 ## What to try
 
